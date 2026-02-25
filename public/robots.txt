@@ -1,0 +1,7 @@
+User-agent: Googlebot
+Disallow: /nogooglebot/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://shallow-candid-quail-zubrr1.teleporthq.app/sitemap.xml
